@@ -171,5 +171,5 @@ code {
   border-radius: 6px;
 }
 .support-link {
-  color: #fff;
+  color: #fff !important;
 }
